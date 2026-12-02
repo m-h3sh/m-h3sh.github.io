@@ -1,14 +1,10 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - m-h3sh
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - m-h3sh/lane_detection
+  - m-h3sh/osem_noise
+  - m-h3sh/fpcavity
+  - m-h3sh/m-h3sh.github.io
