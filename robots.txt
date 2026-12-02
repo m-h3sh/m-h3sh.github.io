@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://m-h3sh.github.io/sitemap.xml
