@@ -1,10 +1,15 @@
-github_users:
-  - m-h3sh
-
 repo_description_lines_max: 2
 
 github_repos:
-  - m-h3sh/lane_detection
-  - m-h3sh/osem_noise
   - m-h3sh/fpcavity
+  - m-h3sh/hypex
+  - m-h3sh/lane_detection
+  - m-h3sh/lane_following
+  - m-h3sh/lerobot
   - m-h3sh/m-h3sh.github.io
+  - m-h3sh/osem_noise
+  - m-h3sh/pointcloud_filter
+  - m-h3sh/rl
+  - m-h3sh/simulation
+  - m-h3sh/soundmanip
+  - m-h3sh/zed_ground_masking

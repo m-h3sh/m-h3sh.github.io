@@ -8,10 +8,7 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: false
-  more_info: >
-    <p>Engineering Physics</p>
-    <p>Indian Institute of Technology Madras</p>
-    <p>Chennai, India</p>
+  more_info:
 
 selected_papers: false
 social: true
