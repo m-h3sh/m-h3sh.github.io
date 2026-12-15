@@ -2,7 +2,6 @@
 layout: page
 permalink: /code/
 title: code
-description: Public GitHub repositories.
 nav: true
 nav_order: 4
 ---
